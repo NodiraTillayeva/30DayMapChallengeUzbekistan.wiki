@@ -1,55 +1,55 @@
 <html><head></head><body><h1>Using Google Earth Engine (GEE)</h1>
 <p><em>A beginner-friendly guide for the 30 Day Map Challenge</em></p>
 <blockquote>
-<p>This page is written for newcomers who want to make maps quickly with Google Earth Engine (GEE) for the 30 Day Map Challenge. It covers setup, essential concepts, and copy‑pasteable examples.</p>
+<p>This page is written for newcomers who want to make maps quickly with Google Earth Engine (GEE) for the 30 Day Map Challenge. It covers setup, essential concepts, and copy-pasteable examples.</p>
 </blockquote>
 <hr>
 <h2>Table of contents</h2>
 <ol>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#what-is-gee">What is GEE?</a></p>
+<p>What is GEE?</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#set-up-your-gee-account">Set up your GEE account</a></p>
+<p>Set up your GEE account</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#core-concepts-in-10-minutes">Core concepts in 10 minutes</a></p>
+<p>Core concepts in 10 minutes</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#quickstart-tashkent-hello-world">Quickstart: Tashkent “Hello, World”</a></p>
+<p>Quickstart: Tashkent “Hello, World”</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#quickstart-uzbekistan-ndvi">Quickstart: Uzbekistan NDVI</a></p>
+<p>Quickstart: Uzbekistan NDVI</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#exporting-maps-and-data">Exporting maps and data</a></p>
+<p>Exporting maps and data</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#useful-datasets">Useful datasets</a></p>
+<p>Useful datasets</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#tips-for-the-30-day-map-challenge">Tips for the 30 Day Map Challenge</a></p>
+<p>Tips for the 30 Day Map Challenge</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#troubleshooting">Troubleshooting</a></p>
+<p>Troubleshooting</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#further-learning">Further learning</a></p>
+<p>Further learning</p>
 </li>
 <li>
-<p><a href="https://chatgpt.com/c/68f7269b-3684-8324-960b-dbcfb08b91cb#contributing">Contributing</a></p>
+<p>Contributing</p>
 </li>
 </ol>
 <hr>
 <h2>What is GEE?</h2>
-<p>Google Earth Engine (GEE) is a cloud platform with petabytes of geospatial data (satellite imagery, climate, elevation, land cover, more) and server‑side processing. You write code directly in your browser, and GEE runs the heavy computations on Google’s servers.</p>
+<p>Google Earth Engine (GEE) is a cloud platform with petabytes of geospatial data (satellite imagery, climate, elevation, land cover, more) and server-side processing. You write code directly in your browser, and GEE runs the heavy computations on Google’s servers.</p>
 <p><strong>Why use it?</strong></p>
 <ul>
 <li>
 <p>No need to download massive datasets.</p>
 </li>
 <li>
-<p>Free for research and non‑commercial use.</p>
+<p>Free for research and non-commercial use.</p>
 </li>
 <li>
 <p>Great for quick map ideas and daily challenges.</p>
@@ -92,7 +92,7 @@
 <p><strong>ee.Image</strong> – a single raster (e.g., one Landsat scene).</p>
 </li>
 <li>
-<p><strong>ee.ImageCollection</strong> – a group of images (e.g., all Sentinel‑2 scenes in 2023).</p>
+<p><strong>ee.ImageCollection</strong> – a group of images (e.g., all Sentinel-2 scenes in 2023).</p>
 </li>
 <li>
 <p><strong>ee.Geometry / ee.Feature / ee.FeatureCollection</strong> – points, polygons, and vector data.</p>
@@ -184,7 +184,7 @@ print('Mean NDVI (2023, UZB):', meanNdvi);
 <p><strong>Tips:</strong></p>
 <ul>
 <li>
-<p>Use <code inline="">scale = 10</code> for Sentinel‑2, <code inline="">scale = 30</code> for Landsat.</p>
+<p>Use <code inline="">scale = 10</code> for Sentinel-2, <code inline="">scale = 30</code> for Landsat.</p>
 </li>
 <li>
 <p>Reduce your region size if the export task fails.</p>
@@ -199,7 +199,7 @@ print('Mean NDVI (2023, UZB):', meanNdvi);
 
 Theme | Dataset | ID
 -- | -- | --
-Optical | Sentinel‑2 SR | COPERNICUS/S2_SR
+Optical | Sentinel-2 SR | COPERNICUS/S2_SR
 Optical | Landsat 8 SR | LANDSAT/LC08/C01/T1_SR
 Vegetation | MODIS NDVI | MODIS/006/MOD13Q1
 Elevation | SRTM 30 m | USGS/SRTMGL1_003
@@ -249,13 +249,13 @@ Climate | CHIRPS Rainfall | UCSB-CHG/CHIRPS/DAILY
 <h2>Further learning</h2>
 <ul>
 <li>
-<p>Official Guide: <a href="https://developers.google.com/earth-engine">https://developers.google.com/earth-engine</a></p>
+<p><a href="https://developers.google.com/earth-engine">Official Guide</a></p>
 </li>
 <li>
-<p>YouTube Tutorials: search <em>“Google Earth Engine tutorial”</em></p>
+<p><a href="https://www.youtube.com/results?search_query=Google+Earth+Engine+tutorial">YouTube Tutorials</a></p>
 </li>
 <li>
-<p>Awesome Earth Engine Repo: <a href="https://github.com/gee-community/awesome-earth-engine">https://github.com/gee-community/awesome-earth-engine</a></p>
+<p><a href="https://github.com/gee-community/awesome-earth-engine">Awesome Earth Engine Repo</a></p>
 </li>
 </ul>
 <hr>
@@ -270,7 +270,7 @@ Add your own code snippets for daily challenges (e.g., <em>Rivers</em>, <em>Popu
 
 *A beginner-friendly guide for the 30 Day Map Challenge*
 
-> This page is written for newcomers who want to make maps quickly with Google Earth Engine (GEE) for the 30 Day Map Challenge. It covers setup, essential concepts, and copy‑pasteable examples.
+> This page is written for newcomers who want to make maps quickly with Google Earth Engine (GEE) for the 30 Day Map Challenge. It covers setup, essential concepts, and copy-pasteable examples.
 
 ---
 
@@ -292,12 +292,12 @@ Add your own code snippets for daily challenges (e.g., <em>Rivers</em>, <em>Popu
 
 ## What is GEE?
 
-Google Earth Engine (GEE) is a cloud platform with petabytes of geospatial data (satellite imagery, climate, elevation, land cover, more) and server‑side processing. You write code directly in your browser, and GEE runs the heavy computations on Google’s servers.
+Google Earth Engine (GEE) is a cloud platform with petabytes of geospatial data (satellite imagery, climate, elevation, land cover, more) and server-side processing. You write code directly in your browser, and GEE runs the heavy computations on Google’s servers.
 
 **Why use it?**
 
 * No need to download massive datasets.
-* Free for research and non‑commercial use.
+* Free for research and non-commercial use.
 * Great for quick map ideas and daily challenges.
 
 ---
@@ -320,7 +320,7 @@ Google Earth Engine (GEE) is a cloud platform with petabytes of geospatial data 
 ## Core concepts in 10 minutes
 
 * **ee.Image** – a single raster (e.g., one Landsat scene).
-* **ee.ImageCollection** – a group of images (e.g., all Sentinel‑2 scenes in 2023).
+* **ee.ImageCollection** – a group of images (e.g., all Sentinel-2 scenes in 2023).
 * **ee.Geometry / ee.Feature / ee.FeatureCollection** – points, polygons, and vector data.
 * **Filtering** – use `.filterDate()` and `.filterBounds()` to select data.
 * **Reducers** – summarize or combine data (e.g., `.median()`, `.mean()`).
@@ -415,7 +415,7 @@ Export.table.toDrive({
 
 > **Tips:**
 >
-> * Use `scale = 10` for Sentinel‑2, `scale = 30` for Landsat.
+> * Use `scale = 10` for Sentinel-2, `scale = 30` for Landsat.
 > * Reduce your region size if the export task fails.
 > * Exports appear under the **Tasks** tab.
 
@@ -425,7 +425,7 @@ Export.table.toDrive({
 
 | Theme      | Dataset             | ID                       |
 | ---------- | ------------------- | ------------------------ |
-| Optical    | Sentinel‑2 SR       | `COPERNICUS/S2_SR`       |
+| Optical    | Sentinel-2 SR       | `COPERNICUS/S2_SR`       |
 | Optical    | Landsat 8 SR        | `LANDSAT/LC08/C01/T1_SR` |
 | Vegetation | MODIS NDVI          | `MODIS/006/MOD13Q1`      |
 | Elevation  | SRTM 30 m           | `USGS/SRTMGL1_003`       |
@@ -457,9 +457,9 @@ Export.table.toDrive({
 
 ## Further learning
 
-* Official Guide: [https://developers.google.com/earth-engine](https://developers.google.com/earth-engine)
-* YouTube Tutorials: search *“Google Earth Engine tutorial”*
-* Awesome Earth Engine Repo: [https://github.com/gee-community/awesome-earth-engine](https://github.com/gee-community/awesome-earth-engine)
+*  [[Official Guide](https://developers.google.com/earth-engine)](https://developers.google.com/earth-engine)
+*  [[YouTube Tutorials](https://www.youtube.com/results?search_query=Google+Earth+Engine+tutorial)](https://www.youtube.com/results?search_query=Google+Earth+Engine+tutorial)
+*  [[Awesome Earth Engine Repo](https://github.com/gee-community/awesome-earth-engine)](https://github.com/gee-community/awesome-earth-engine)
 
 ---
 
