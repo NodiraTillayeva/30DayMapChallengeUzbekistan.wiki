@@ -149,6 +149,7 @@ m
 </li>
 </ul>
 <p data-start="4694" data-end="4786">Now you can explore your own datasets and make your own maps for the <strong data-start="4763" data-end="4785">#30DayMapChallenge</strong>!</p>
+https://python-visualization.github.io/folium/latest/getting_started.html
 <!--EndFragment-->
 </body>
 </html>
